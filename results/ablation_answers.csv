@@ -1,0 +1,5 @@
+question,compare,segment acc change (points),song acc change (points),verdict
+"Input effect: log-mel vs MFCC (same BiGRU, no augmentation)",B vs A,3.3,1.8,clear gain
+CNN effect: CNN front end vs none (same log-mel input + SpecAugment),D vs C,7.6,4.4,clear gain
+Augmentation effect: SpecAugment vs none (same CRNN),D vs E,-1.2,0.4,no clear difference
+Sequence effect: GRU over time vs time-averaging (same CNN + SpecAugment),D vs F,-0.8,-0.2,no clear difference

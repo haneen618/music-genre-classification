@@ -1,0 +1,22 @@
+{
+  "genres": [
+    "blues",
+    "classical",
+    "country",
+    "disco",
+    "hiphop",
+    "jazz",
+    "metal",
+    "pop",
+    "reggae",
+    "rock"
+  ],
+  "sr": 22050,
+  "seg_sec": 3,
+  "n_mfcc": 20,
+  "n_mels": 128,
+  "n_fft": 2048,
+  "hop": 512,
+  "best_model": "crnn",
+  "best_input": "mel"
+}

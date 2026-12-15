@@ -1,0 +1,230 @@
+[{"stream_name":"stderr","time":8.732998173,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.733080538,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.733086075,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.733088908,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.344466434,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.344518596,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.344524839,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.344528521,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":20.198896514,"data":"device: cuda | librosa 0.11.0 | torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":21.79385338,"data":"/kaggle/input/datasets/andradaolteanu/gtzan-dataset-music-genre-classification/Data/genres_original | 1000 audio files\n"}
+,{"stream_name":"stdout","time":21.793895947,"data":"{'blues': 100, 'classical': 100, 'country': 100, 'disco': 100, 'hiphop': 100, 'jazz': 100, 'metal': 100, 'pop': 100, 'reggae': 100, 'rock': 100}\n"}
+,{"stream_name":"stderr","time":89.326664391,"data":"/tmp/ipykernel_23/642125678.py:24: UserWarning: PySoundFile failed. Trying audioread instead.\n"}
+,{"stream_name":"stderr","time":89.327863531,"data":"/usr/local/lib/python3.13/dist-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load\n"}
+,{"stream_name":"stderr","time":89.327891394,"data":"\tDeprecated as of librosa version 0.10.0.\n"}
+,{"stream_name":"stderr","time":89.328036845,"data":"\tIt will be removed in librosa version 1.0.\n"}
+,{"stream_name":"stderr","time":89.328052057,"data":"  y, sr_native = __audioread_load(path, offset, duration, dtype)\n"}
+,{"stream_name":"stderr","time":89.536095065,"data":"/tmp/ipykernel_23/642125678.py:24: UserWarning: PySoundFile failed. Trying audioread instead.\n"}
+,{"stream_name":"stderr","time":89.536128529,"data":"/usr/local/lib/python3.13/dist-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load\n"}
+,{"stream_name":"stderr","time":89.536136626,"data":"\tDeprecated as of librosa version 0.10.0.\n"}
+,{"stream_name":"stderr","time":89.5361438,"data":"\tIt will be removed in librosa version 1.0.\n"}
+,{"stream_name":"stderr","time":89.536149799,"data":"  y, sr_native = __audioread_load(path, offset, duration, dtype)\n"}
+,{"stream_name":"stderr","time":89.536155558,"data":"\n"}
+,{"stream_name":"stderr","time":89.536161117,"data":"/tmp/ipykernel_23/642125678.py:24: UserWarning: PySoundFile failed. Trying audioread instead.\n"}
+,{"stream_name":"stderr","time":89.536167259,"data":"/usr/local/lib/python3.13/dist-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load\n"}
+,{"stream_name":"stderr","time":89.536173472,"data":"\tDeprecated as of librosa version 0.10.0.\n"}
+,{"stream_name":"stderr","time":89.536178869,"data":"\tIt will be removed in librosa version 1.0.\n"}
+,{"stream_name":"stderr","time":89.536184748,"data":"  y, sr_native = __audioread_load(path, offset, duration, dtype)\n"}
+,{"stream_name":"stdout","time":121.002387951,"data":"skipped unreadable file: jazz.00054.wav\n"}
+,{"stream_name":"stdout","time":121.727664849,"data":"features extracted in 100 s\n"}
+,{"stream_name":"stdout","time":121.727718869,"data":"MFCC sequences: (9990, 130, 20) | log-mel: (9990, 128, 130) | songs: 999\n"}
+,{"stream_name":"stdout","time":122.687281019,"data":"songs:    train 699 | val 150 | test 150\n"}
+,{"stream_name":"stdout","time":122.687312915,"data":"segments: train 6990 | val 1500 | test 1500\n"}
+,{"stream_name":"stdout","time":124.428794787,"data":"stats (9990, 40)\n"}
+,{"stream_name":"stdout","time":124.428842661,"data":"seq (9990, 130, 20)\n"}
+,{"stream_name":"stdout","time":124.428848355,"data":"mel (9990, 128, 130)\n"}
+,{"stream_name":"stdout","time":124.629352581,"data":"MLP (averaged MFCC)    input (40,) -\u003e output (2, 10) | 45,450 params\n"}
+,{"stream_name":"stdout","time":124.779288105,"data":"LSTM                   input (130, 20) -\u003e output (2, 10) | 210,186 params\n"}
+,{"stream_name":"stdout","time":124.779319859,"data":"BiGRU + Attention      input (130, 20) -\u003e output (2, 10) | 447,243 params\n"}
+,{"stream_name":"stdout","time":124.855612396,"data":"CRNN (log-mel)         input (128, 130) -\u003e output (2, 10) | 539,978 params\n"}
+,{"stream_name":"stdout","time":125.056471806,"data":"\n"}
+,{"stream_name":"stdout","time":125.056511034,"data":"=== MLP (averaged MFCC) (45,450 params) ===\n"}
+,{"stream_name":"stdout","time":131.845274163,"data":"  epoch  1 | train loss 1.693 acc 0.470 | val loss 1.416 acc 0.586\n"}
+,{"stream_name":"stdout","time":132.218690719,"data":"  epoch  2 | train loss 1.397 acc 0.609 | val loss 1.310 acc 0.659\n"}
+,{"stream_name":"stdout","time":132.556801475,"data":"  epoch  3 | train loss 1.294 acc 0.651 | val loss 1.287 acc 0.659\n"}
+,{"stream_name":"stdout","time":132.894231853,"data":"  epoch  4 | train loss 1.241 acc 0.677 | val loss 1.251 acc 0.676\n"}
+,{"stream_name":"stdout","time":133.236922983,"data":"  epoch  5 | train loss 1.196 acc 0.706 | val loss 1.235 acc 0.686\n"}
+,{"stream_name":"stdout","time":133.572901182,"data":"  epoch  6 | train loss 1.167 acc 0.718 | val loss 1.224 acc 0.679\n"}
+,{"stream_name":"stdout","time":133.908638851,"data":"  epoch  7 | train loss 1.140 acc 0.728 | val loss 1.203 acc 0.693\n"}
+,{"stream_name":"stdout","time":134.250512246,"data":"  epoch  8 | train loss 1.112 acc 0.745 | val loss 1.234 acc 0.681\n"}
+,{"stream_name":"stdout","time":134.584542804,"data":"  epoch  9 | train loss 1.094 acc 0.751 | val loss 1.212 acc 0.687\n"}
+,{"stream_name":"stdout","time":134.922252027,"data":"  epoch 10 | train loss 1.067 acc 0.765 | val loss 1.229 acc 0.683\n"}
+,{"stream_name":"stdout","time":135.264869053,"data":"  epoch 11 | train loss 1.051 acc 0.775 | val loss 1.205 acc 0.701\n"}
+,{"stream_name":"stdout","time":135.603472239,"data":"  epoch 12 | train loss 1.044 acc 0.779 | val loss 1.200 acc 0.695\n"}
+,{"stream_name":"stdout","time":135.942979762,"data":"  epoch 13 | train loss 1.035 acc 0.784 | val loss 1.233 acc 0.690\n"}
+,{"stream_name":"stdout","time":136.300639523,"data":"  epoch 14 | train loss 1.023 acc 0.785 | val loss 1.206 acc 0.693\n"}
+,{"stream_name":"stdout","time":136.641661799,"data":"  epoch 15 | train loss 1.013 acc 0.796 | val loss 1.230 acc 0.687\n"}
+,{"stream_name":"stdout","time":136.986974731,"data":"  epoch 16 | train loss 0.984 acc 0.813 | val loss 1.188 acc 0.703\n"}
+,{"stream_name":"stdout","time":137.332920404,"data":"  epoch 17 | train loss 0.982 acc 0.814 | val loss 1.204 acc 0.704\n"}
+,{"stream_name":"stdout","time":137.675612875,"data":"  epoch 18 | train loss 0.963 acc 0.824 | val loss 1.208 acc 0.697\n"}
+,{"stream_name":"stdout","time":138.028302058,"data":"  epoch 19 | train loss 0.963 acc 0.820 | val loss 1.199 acc 0.701\n"}
+,{"stream_name":"stdout","time":138.373771082,"data":"  epoch 20 | train loss 0.957 acc 0.825 | val loss 1.209 acc 0.698\n"}
+,{"stream_name":"stdout","time":138.716611893,"data":"  epoch 21 | train loss 0.952 acc 0.832 | val loss 1.202 acc 0.701\n"}
+,{"stream_name":"stdout","time":139.068190653,"data":"  epoch 22 | train loss 0.943 acc 0.832 | val loss 1.204 acc 0.703\n"}
+,{"stream_name":"stdout","time":139.412509496,"data":"  epoch 23 | train loss 0.941 acc 0.834 | val loss 1.199 acc 0.704\n"}
+,{"stream_name":"stdout","time":139.754943023,"data":"  epoch 24 | train loss 0.932 acc 0.840 | val loss 1.199 acc 0.703\n"}
+,{"stream_name":"stdout","time":140.103586251,"data":"  epoch 25 | train loss 0.938 acc 0.833 | val loss 1.197 acc 0.705\n"}
+,{"stream_name":"stdout","time":140.44563806,"data":"  epoch 26 | train loss 0.930 acc 0.841 | val loss 1.208 acc 0.705\n"}
+,{"stream_name":"stdout","time":140.783554805,"data":"  epoch 27 | train loss 0.931 acc 0.838 | val loss 1.201 acc 0.700\n"}
+,{"stream_name":"stdout","time":141.131820678,"data":"  epoch 28 | train loss 0.930 acc 0.838 | val loss 1.195 acc 0.705\n"}
+,{"stream_name":"stdout","time":141.474837311,"data":"  epoch 29 | train loss 0.921 acc 0.845 | val loss 1.213 acc 0.698\n"}
+,{"stream_name":"stdout","time":141.825941163,"data":"  epoch 30 | train loss 0.919 acc 0.847 | val loss 1.194 acc 0.706\n"}
+,{"stream_name":"stdout","time":142.200303011,"data":"  epoch 31 | train loss 0.915 acc 0.851 | val loss 1.203 acc 0.703\n"}
+,{"stream_name":"stdout","time":142.543543517,"data":"  epoch 32 | train loss 0.919 acc 0.847 | val loss 1.205 acc 0.697\n"}
+,{"stream_name":"stdout","time":142.892726105,"data":"  epoch 33 | train loss 0.911 acc 0.851 | val loss 1.202 acc 0.705\n"}
+,{"stream_name":"stdout","time":143.254034787,"data":"  epoch 34 | train loss 0.908 acc 0.851 | val loss 1.205 acc 0.701\n"}
+,{"stream_name":"stdout","time":143.59452822,"data":"  epoch 35 | train loss 0.903 acc 0.858 | val loss 1.193 acc 0.708\n"}
+,{"stream_name":"stdout","time":143.934443945,"data":"  epoch 36 | train loss 0.909 acc 0.850 | val loss 1.200 acc 0.712\n"}
+,{"stream_name":"stdout","time":144.296468546,"data":"  epoch 37 | train loss 0.901 acc 0.859 | val loss 1.200 acc 0.703\n"}
+,{"stream_name":"stdout","time":144.646030956,"data":"  epoch 38 | train loss 0.902 acc 0.853 | val loss 1.197 acc 0.709\n"}
+,{"stream_name":"stdout","time":144.99752371,"data":"  epoch 39 | train loss 0.900 acc 0.854 | val loss 1.200 acc 0.709\n"}
+,{"stream_name":"stdout","time":146.271659271,"data":"  epoch 40 | train loss 0.903 acc 0.856 | val loss 1.201 acc 0.705\n"}
+,{"stream_name":"stdout","time":146.271692837,"data":"TEST -\u003e segment acc 0.680 | song acc (soft vote) 0.787\n"}
+,{"stream_name":"stdout","time":146.27169829,"data":"\n"}
+,{"stream_name":"stdout","time":146.271702349,"data":"=== LSTM (210,186 params) ===\n"}
+,{"stream_name":"stdout","time":150.137607947,"data":"  epoch  1 | train loss 1.886 acc 0.364 | val loss 1.681 acc 0.440\n"}
+,{"stream_name":"stdout","time":151.047554719,"data":"  epoch  2 | train loss 1.654 acc 0.475 | val loss 1.674 acc 0.458\n"}
+,{"stream_name":"stdout","time":151.971590193,"data":"  epoch  3 | train loss 1.577 acc 0.511 | val loss 1.615 acc 0.479\n"}
+,{"stream_name":"stdout","time":152.899582556,"data":"  epoch  4 | train loss 1.504 acc 0.555 | val loss 1.546 acc 0.523\n"}
+,{"stream_name":"stdout","time":153.814290899,"data":"  epoch  5 | train loss 1.442 acc 0.583 | val loss 1.515 acc 0.534\n"}
+,{"stream_name":"stdout","time":154.724987442,"data":"  epoch  6 | train loss 1.392 acc 0.607 | val loss 1.529 acc 0.535\n"}
+,{"stream_name":"stdout","time":155.648307818,"data":"  epoch  7 | train loss 1.319 acc 0.644 | val loss 1.509 acc 0.571\n"}
+,{"stream_name":"stdout","time":156.558380282,"data":"  epoch  8 | train loss 1.310 acc 0.648 | val loss 1.450 acc 0.559\n"}
+,{"stream_name":"stdout","time":157.482649584,"data":"  epoch  9 | train loss 1.267 acc 0.668 | val loss 1.502 acc 0.577\n"}
+,{"stream_name":"stdout","time":158.419514037,"data":"  epoch 10 | train loss 1.227 acc 0.683 | val loss 1.436 acc 0.587\n"}
+,{"stream_name":"stdout","time":159.339036314,"data":"  epoch 11 | train loss 1.168 acc 0.713 | val loss 1.446 acc 0.561\n"}
+,{"stream_name":"stdout","time":160.254634904,"data":"  epoch 12 | train loss 1.151 acc 0.716 | val loss 1.451 acc 0.601\n"}
+,{"stream_name":"stdout","time":161.176614752,"data":"  epoch 13 | train loss 1.103 acc 0.741 | val loss 1.563 acc 0.578\n"}
+,{"stream_name":"stdout","time":162.104160924,"data":"  epoch 14 | train loss 1.089 acc 0.747 | val loss 1.456 acc 0.617\n"}
+,{"stream_name":"stdout","time":163.029238158,"data":"  epoch 15 | train loss 1.050 acc 0.768 | val loss 1.374 acc 0.627\n"}
+,{"stream_name":"stdout","time":163.948902449,"data":"  epoch 16 | train loss 1.020 acc 0.781 | val loss 1.476 acc 0.607\n"}
+,{"stream_name":"stdout","time":164.873143693,"data":"  epoch 17 | train loss 1.002 acc 0.787 | val loss 1.408 acc 0.624\n"}
+,{"stream_name":"stdout","time":165.79831004,"data":"  epoch 18 | train loss 0.959 acc 0.811 | val loss 1.419 acc 0.620\n"}
+,{"stream_name":"stdout","time":166.726727118,"data":"  epoch 19 | train loss 0.968 acc 0.803 | val loss 1.426 acc 0.613\n"}
+,{"stream_name":"stdout","time":167.656214254,"data":"  epoch 20 | train loss 0.868 acc 0.853 | val loss 1.434 acc 0.631\n"}
+,{"stream_name":"stdout","time":168.583519773,"data":"  epoch 21 | train loss 0.831 acc 0.867 | val loss 1.437 acc 0.642\n"}
+,{"stream_name":"stdout","time":169.513293056,"data":"  epoch 22 | train loss 0.814 acc 0.873 | val loss 1.490 acc 0.617\n"}
+,{"stream_name":"stdout","time":170.439521691,"data":"  epoch 23 | train loss 0.785 acc 0.887 | val loss 1.463 acc 0.633\n"}
+,{"stream_name":"stdout","time":171.372620535,"data":"  epoch 24 | train loss 0.777 acc 0.893 | val loss 1.513 acc 0.632\n"}
+,{"stream_name":"stdout","time":172.310905069,"data":"  epoch 25 | train loss 0.770 acc 0.894 | val loss 1.442 acc 0.645\n"}
+,{"stream_name":"stdout","time":173.243898811,"data":"  epoch 26 | train loss 0.738 acc 0.910 | val loss 1.497 acc 0.640\n"}
+,{"stream_name":"stdout","time":174.177736161,"data":"  epoch 27 | train loss 0.730 acc 0.913 | val loss 1.425 acc 0.659\n"}
+,{"stream_name":"stdout","time":175.111478518,"data":"  epoch 28 | train loss 0.722 acc 0.917 | val loss 1.537 acc 0.635\n"}
+,{"stream_name":"stdout","time":176.044756472,"data":"  epoch 29 | train loss 0.701 acc 0.924 | val loss 1.544 acc 0.634\n"}
+,{"stream_name":"stdout","time":176.984854542,"data":"  epoch 30 | train loss 0.690 acc 0.930 | val loss 1.508 acc 0.649\n"}
+,{"stream_name":"stdout","time":177.924325956,"data":"  epoch 31 | train loss 0.669 acc 0.941 | val loss 1.522 acc 0.649\n"}
+,{"stream_name":"stdout","time":178.865944186,"data":"  epoch 32 | train loss 0.652 acc 0.949 | val loss 1.515 acc 0.648\n"}
+,{"stream_name":"stdout","time":179.802804687,"data":"  epoch 33 | train loss 0.634 acc 0.957 | val loss 1.542 acc 0.651\n"}
+,{"stream_name":"stdout","time":180.74089008,"data":"  epoch 34 | train loss 0.622 acc 0.962 | val loss 1.539 acc 0.648\n"}
+,{"stream_name":"stdout","time":181.684038091,"data":"  epoch 35 | train loss 0.616 acc 0.966 | val loss 1.567 acc 0.642\n"}
+,{"stream_name":"stdout","time":181.684087838,"data":"  early stop at epoch 35, best val acc 0.659\n"}
+,{"stream_name":"stdout","time":181.68409251,"data":"TEST -\u003e segment acc 0.624 | song acc (soft vote) 0.740\n"}
+,{"stream_name":"stdout","time":181.684095902,"data":"\n"}
+,{"stream_name":"stdout","time":181.684109423,"data":"=== BiGRU + Attention (447,243 params) ===\n"}
+,{"stream_name":"stdout","time":183.356548318,"data":"  epoch  1 | train loss 1.642 acc 0.481 | val loss 1.460 acc 0.558\n"}
+,{"stream_name":"stdout","time":184.809795969,"data":"  epoch  2 | train loss 1.340 acc 0.627 | val loss 1.369 acc 0.626\n"}
+,{"stream_name":"stdout","time":186.283557927,"data":"  epoch  3 | train loss 1.193 acc 0.699 | val loss 1.313 acc 0.634\n"}
+,{"stream_name":"stdout","time":187.727648946,"data":"  epoch  4 | train loss 1.071 acc 0.756 | val loss 1.291 acc 0.663\n"}
+,{"stream_name":"stdout","time":189.186354149,"data":"  epoch  5 | train loss 0.971 acc 0.803 | val loss 1.236 acc 0.683\n"}
+,{"stream_name":"stdout","time":190.652701799,"data":"  epoch  6 | train loss 0.888 acc 0.844 | val loss 1.230 acc 0.684\n"}
+,{"stream_name":"stdout","time":192.127420368,"data":"  epoch  7 | train loss 0.818 acc 0.881 | val loss 1.261 acc 0.683\n"}
+,{"stream_name":"stdout","time":193.598527918,"data":"  epoch  8 | train loss 0.771 acc 0.906 | val loss 1.239 acc 0.700\n"}
+,{"stream_name":"stdout","time":195.076121545,"data":"  epoch  9 | train loss 0.720 acc 0.930 | val loss 1.242 acc 0.705\n"}
+,{"stream_name":"stdout","time":196.561822337,"data":"  epoch 10 | train loss 0.696 acc 0.942 | val loss 1.317 acc 0.685\n"}
+,{"stream_name":"stdout","time":198.048632691,"data":"  epoch 11 | train loss 0.666 acc 0.953 | val loss 1.276 acc 0.704\n"}
+,{"stream_name":"stdout","time":199.531893724,"data":"  epoch 12 | train loss 0.634 acc 0.966 | val loss 1.320 acc 0.687\n"}
+,{"stream_name":"stdout","time":201.023923261,"data":"  epoch 13 | train loss 0.617 acc 0.974 | val loss 1.324 acc 0.699\n"}
+,{"stream_name":"stdout","time":202.515740158,"data":"  epoch 14 | train loss 0.585 acc 0.985 | val loss 1.293 acc 0.703\n"}
+,{"stream_name":"stdout","time":204.008155753,"data":"  epoch 15 | train loss 0.569 acc 0.991 | val loss 1.298 acc 0.702\n"}
+,{"stream_name":"stdout","time":205.498603464,"data":"  epoch 16 | train loss 0.562 acc 0.994 | val loss 1.320 acc 0.695\n"}
+,{"stream_name":"stdout","time":206.998494849,"data":"  epoch 17 | train loss 0.557 acc 0.994 | val loss 1.331 acc 0.684\n"}
+,{"stream_name":"stdout","time":206.998562743,"data":"  early stop at epoch 17, best val acc 0.705\n"}
+,{"stream_name":"stdout","time":206.99857116,"data":"TEST -\u003e segment acc 0.691 | song acc (soft vote) 0.793\n"}
+,{"stream_name":"stdout","time":206.998578069,"data":"\n"}
+,{"stream_name":"stdout","time":206.998583482,"data":"=== CRNN (log-mel) (539,978 params) ===\n"}
+,{"stream_name":"stdout","time":214.054803771,"data":"  epoch  1 | train loss 1.582 acc 0.506 | val loss 1.577 acc 0.509\n"}
+,{"stream_name":"stdout","time":220.06181587,"data":"  epoch  2 | train loss 1.306 acc 0.642 | val loss 1.510 acc 0.550\n"}
+,{"stream_name":"stdout","time":226.076308528,"data":"  epoch  3 | train loss 1.152 acc 0.728 | val loss 1.421 acc 0.597\n"}
+,{"stream_name":"stdout","time":232.127334217,"data":"  epoch  4 | train loss 1.046 acc 0.774 | val loss 1.218 acc 0.689\n"}
+,{"stream_name":"stdout","time":238.194491993,"data":"  epoch  5 | train loss 0.981 acc 0.797 | val loss 1.052 acc 0.766\n"}
+,{"stream_name":"stdout","time":244.27670285,"data":"  epoch  6 | train loss 0.936 acc 0.821 | val loss 1.241 acc 0.689\n"}
+,{"stream_name":"stdout","time":250.36472686,"data":"  epoch  7 | train loss 0.892 acc 0.843 | val loss 1.073 acc 0.767\n"}
+,{"stream_name":"stdout","time":256.425315565,"data":"  epoch  8 | train loss 0.839 acc 0.870 | val loss 1.142 acc 0.755\n"}
+,{"stream_name":"stdout","time":262.482724126,"data":"  epoch  9 | train loss 0.828 acc 0.871 | val loss 1.328 acc 0.695\n"}
+,{"stream_name":"stdout","time":268.507655207,"data":"  epoch 10 | train loss 0.790 acc 0.889 | val loss 1.043 acc 0.791\n"}
+,{"stream_name":"stdout","time":274.539633305,"data":"  epoch 11 | train loss 0.760 acc 0.899 | val loss 1.092 acc 0.777\n"}
+,{"stream_name":"stdout","time":280.563279514,"data":"  epoch 12 | train loss 0.745 acc 0.907 | val loss 0.986 acc 0.801\n"}
+,{"stream_name":"stdout","time":286.577802203,"data":"  epoch 13 | train loss 0.734 acc 0.915 | val loss 1.031 acc 0.788\n"}
+,{"stream_name":"stdout","time":292.587617329,"data":"  epoch 14 | train loss 0.695 acc 0.932 | val loss 1.054 acc 0.805\n"}
+,{"stream_name":"stdout","time":298.60358534,"data":"  epoch 15 | train loss 0.698 acc 0.931 | val loss 1.146 acc 0.753\n"}
+,{"stream_name":"stdout","time":304.622319664,"data":"  epoch 16 | train loss 0.675 acc 0.939 | val loss 1.129 acc 0.758\n"}
+,{"stream_name":"stdout","time":310.651377109,"data":"  epoch 17 | train loss 0.683 acc 0.934 | val loss 1.130 acc 0.774\n"}
+,{"stream_name":"stdout","time":316.67179111,"data":"  epoch 18 | train loss 0.655 acc 0.945 | val loss 1.176 acc 0.752\n"}
+,{"stream_name":"stdout","time":322.712235414,"data":"  epoch 19 | train loss 0.610 acc 0.969 | val loss 0.994 acc 0.820\n"}
+,{"stream_name":"stdout","time":328.759937628,"data":"  epoch 20 | train loss 0.602 acc 0.972 | val loss 1.083 acc 0.785\n"}
+,{"stream_name":"stdout","time":334.804551262,"data":"  epoch 21 | train loss 0.597 acc 0.974 | val loss 1.007 acc 0.811\n"}
+,{"stream_name":"stdout","time":340.866257131,"data":"  epoch 22 | train loss 0.592 acc 0.976 | val loss 1.137 acc 0.768\n"}
+,{"stream_name":"stdout","time":346.896990045,"data":"  epoch 23 | train loss 0.590 acc 0.974 | val loss 1.116 acc 0.767\n"}
+,{"stream_name":"stdout","time":352.936236918,"data":"  epoch 24 | train loss 0.574 acc 0.984 | val loss 0.977 acc 0.823\n"}
+,{"stream_name":"stdout","time":358.977804041,"data":"  epoch 25 | train loss 0.566 acc 0.986 | val loss 1.003 acc 0.812\n"}
+,{"stream_name":"stdout","time":365.015439447,"data":"  epoch 26 | train loss 0.565 acc 0.987 | val loss 0.973 acc 0.819\n"}
+,{"stream_name":"stdout","time":371.053323983,"data":"  epoch 27 | train loss 0.567 acc 0.985 | val loss 1.008 acc 0.810\n"}
+,{"stream_name":"stdout","time":377.088898027,"data":"  epoch 28 | train loss 0.560 acc 0.988 | val loss 0.981 acc 0.819\n"}
+,{"stream_name":"stdout","time":383.138009774,"data":"  epoch 29 | train loss 0.554 acc 0.991 | val loss 0.963 acc 0.831\n"}
+,{"stream_name":"stdout","time":389.189390865,"data":"  epoch 30 | train loss 0.555 acc 0.990 | val loss 0.982 acc 0.819\n"}
+,{"stream_name":"stdout","time":395.232419306,"data":"  epoch 31 | train loss 0.553 acc 0.990 | val loss 1.010 acc 0.809\n"}
+,{"stream_name":"stdout","time":401.293345916,"data":"  epoch 32 | train loss 0.553 acc 0.992 | val loss 0.948 acc 0.835\n"}
+,{"stream_name":"stdout","time":407.324197863,"data":"  epoch 33 | train loss 0.551 acc 0.991 | val loss 0.943 acc 0.842\n"}
+,{"stream_name":"stdout","time":413.362002174,"data":"  epoch 34 | train loss 0.549 acc 0.993 | val loss 1.006 acc 0.809\n"}
+,{"stream_name":"stdout","time":419.399991639,"data":"  epoch 35 | train loss 0.546 acc 0.993 | val loss 0.962 acc 0.827\n"}
+,{"stream_name":"stdout","time":425.467103754,"data":"  epoch 36 | train loss 0.550 acc 0.991 | val loss 1.000 acc 0.813\n"}
+,{"stream_name":"stdout","time":431.525340691,"data":"  epoch 37 | train loss 0.548 acc 0.993 | val loss 1.023 acc 0.805\n"}
+,{"stream_name":"stdout","time":437.557627508,"data":"  epoch 38 | train loss 0.550 acc 0.991 | val loss 0.976 acc 0.821\n"}
+,{"stream_name":"stdout","time":443.602160382,"data":"  epoch 39 | train loss 0.543 acc 0.994 | val loss 0.961 acc 0.825\n"}
+,{"stream_name":"stdout","time":449.644717042,"data":"  epoch 40 | train loss 0.543 acc 0.995 | val loss 0.977 acc 0.819\n"}
+,{"stream_name":"stdout","time":449.894261495,"data":"TEST -\u003e segment acc 0.841 | song acc (soft vote) 0.880\n"}
+,{"stream_name":"stdout","time":451.822616654,"data":"best model: CRNN (log-mel)\n"}
+,{"stream_name":"stdout","time":452.77593215,"data":"              precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":452.775979583,"data":"\n"}
+,{"stream_name":"stdout","time":452.775985601,"data":"       blues      0.913     0.913     0.913       150\n"}
+,{"stream_name":"stdout","time":452.775989698,"data":"   classical      0.876     0.987     0.928       150\n"}
+,{"stream_name":"stdout","time":452.775993352,"data":"     country      0.813     0.813     0.813       150\n"}
+,{"stream_name":"stdout","time":452.775996943,"data":"       disco      0.807     0.587     0.680       150\n"}
+,{"stream_name":"stdout","time":452.77600064,"data":"      hiphop      0.827     0.860     0.843       150\n"}
+,{"stream_name":"stdout","time":452.776004999,"data":"        jazz      0.892     0.940     0.916       150\n"}
+,{"stream_name":"stdout","time":452.776008902,"data":"       metal      0.916     0.947     0.931       150\n"}
+,{"stream_name":"stdout","time":452.776012617,"data":"         pop      0.762     0.873     0.814       150\n"}
+,{"stream_name":"stdout","time":452.776016043,"data":"      reggae      0.826     0.853     0.839       150\n"}
+,{"stream_name":"stdout","time":452.776019558,"data":"        rock      0.762     0.640     0.696       150\n"}
+,{"stream_name":"stdout","time":452.77602323,"data":"\n"}
+,{"stream_name":"stdout","time":452.776026749,"data":"    accuracy                          0.841      1500\n"}
+,{"stream_name":"stdout","time":452.776030392,"data":"   macro avg      0.839     0.841     0.837      1500\n"}
+,{"stream_name":"stdout","time":452.776034984,"data":"weighted avg      0.839     0.841     0.837      1500\n"}
+,{"stream_name":"stdout","time":452.776038579,"data":"\n"}
+,{"stream_name":"stdout","time":452.776055319,"data":"Most common mistakes (segments):\n"}
+,{"stream_name":"stdout","time":452.776060266,"data":"  disco      predicted as hiphop     22\n"}
+,{"stream_name":"stdout","time":452.776064578,"data":"  rock       predicted as pop        17\n"}
+,{"stream_name":"stdout","time":452.776068078,"data":"  disco      predicted as pop        16\n"}
+,{"stream_name":"stdout","time":452.776071906,"data":"  country    predicted as rock       14\n"}
+,{"stream_name":"stdout","time":452.776075489,"data":"  hiphop     predicted as disco      12\n"}
+,{"stream_name":"stdout","time":452.776079218,"data":"  rock       predicted as country    8\n"}
+,{"stream_name":"stdout","time":454.495594503,"data":"['__notebook__.ipynb', 'attention_weights.png', 'bigru_attn.pt', 'config.json', 'confusion_matrices.png', 'crnn.pt', 'example_features.png', 'features.npz', 'lstm.pt', 'mlp.pt', 'model_comparison.png', 'normalization.npz', 'results.csv', 'training_curves.png']\n"}
+,{"stream_name":"stdout","time":459.538132957,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":459.538168717,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":465.305573814,"data":"\u001b[0mdisco.00023.wav -\u003e ('pop', 0.8824453353881836)\n"}
+,{"stream_name":"stdout","time":465.860918812,"data":"Automatic (Save \u0026 Run All) run: open the notebook and run this cell to get the demo link.\n"}
+,{"stream_name":"stderr","time":471.01899726,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":471.019045006,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":471.18276523,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":471.1828025,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":472.006441575,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":472.117517807,"data":"[NbConvertApp] Writing 692652 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":474.638555842,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":475.28852115,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":475.288581867,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":475.28894524,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":475.289153553,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":475.289330225,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":475.289529083,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":475.289819693,"data":"[NbConvertApp] Writing 442141 bytes to __results__.html\n"}
+]

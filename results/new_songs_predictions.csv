@@ -1,0 +1,8 @@
+﻿Song,Segments,CRNN (log-mel),CRNN top 3,CRNN segment votes,BiGRU + Attention,LSTM,MLP (averaged MFCC)
+AmrDiab - Tamally Maak,40,disco (34%),"disco 34%, reggae 25%, pop 13%",16 of 40,reggae (46%),reggae (47%),reggae (35%)
+Autumn Leaves - Art Of Mountain,40,classical (56%),"classical 56%, country 25%, jazz 7%",29 of 40,classical (79%),classical (76%),classical (54%)
+Chronixx - Skankin' Sweet,40,reggae (70%),"reggae 70%, disco 16%, hiphop 4%",34 of 40,hiphop (60%),hiphop (48%),hiphop (35%)
+Daft Punk - Get Lucky (Daft Punk Remix),40,reggae (47%),"reggae 47%, disco 33%, hiphop 8%",21 of 40,hiphop (50%),hiphop (65%),hiphop (35%)
+Gojira - Stranded,40,pop (25%),"pop 25%, rock 18%, metal 18%",14 of 40,country (28%),hiphop (31%),pop (33%)
+Taylor Swift - Shake It Off,40,disco (27%),"disco 27%, pop 22%, reggae 19%",13 of 40,hiphop (38%),pop (52%),pop (58%)
+The Weeknd - Blinding Lights,40,pop (29%),"pop 29%, disco 26%, hiphop 14%",17 of 40,hiphop (55%),hiphop (68%),hiphop (31%)
