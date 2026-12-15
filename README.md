@@ -36,6 +36,7 @@ To retrain from scratch, set `RETRAIN = True` and run on Kaggle with a GPU and t
 | Folder / file | Contents |
 |---|---|
 | `results/` | Trained weights (`*.pt`), normalisation statistics, training histories, result tables (including the ablation, `ablation_*.csv`) and all figures |
+| `ablation/ablation.ipynb` | The ablation study (6 variants × 3 seeds, run on a Kaggle GPU). Its result tables are `results/ablation_*.csv` |
 | `new songs/` | Songs from outside GTZAN used to test on unseen, unlabeled data |
 | `demo_songs/` | One test-set song per genre, used for the sample predictions and the demo |
 | `data/` | The GTZAN dataset |
